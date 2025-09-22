@@ -1,1 +1,146 @@
+/* Resetando algumas configurações padrões do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+/* Corpo do site */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #004d00;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    font-size: 18px;
+    font-style: italic;
+}
+
+/* Navegação */
+nav {
+    background-color: #333;
+    padding: 10px 0;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #a4d5a4;
+}
+
+/* Seções */
+section {
+    padding: 20px;
+}
+
+/* Seção Sobre */
+#sobre {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Seção Cardápio */
+#cardapio {
+    background-color: #fff;
+    padding-top: 40px;
+}
+
+.cardapio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.item-cardapio {
+    background-color: white;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.item-cardapio img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.item-cardapio h3 {
+    color: #004d00;
+    margin: 10px 0;
+}
+
+.item-cardapio p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Seção Contato */
+#contato {
+    background-color: #ffffff;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+
+#contato p {
+    font-size: 18px;
+    color: #333;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+    .cardapio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 16px;
+        margin: 0 10px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+}

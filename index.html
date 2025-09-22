@@ -1,1 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Restaurante Beira de Estrada</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
 
+        header {
+            background-color: #004d00;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #a4d5a4;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .cardapio {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .item-cardapio {
+            background-color: white;
+            padding: 15px;
+            width: 250px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .item-cardapio img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .item-cardapio h3 {
+            color: #004d00;
+            margin: 10px 0;
+        }
+
+        .item-cardapio p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Restaurante Beira de Estrada</h1>
+        <p>Sabores da estrada, feitos com carinho!</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre o Restaurante</h2>
+        <p>O Beira de Estrada é um restaurante tradicional que oferece uma experiência gastronômica única para quem está viajando ou à procura de um bom prato caseiro. Localizado na estrada principal, é o lugar perfeito para uma pausa saborosa!</p>
+    </section>
+
+    <section id="cardapio">
+        <h2>Nosso Cardápio</h2>
+        <div class="cardapio">
+            <div class="item-cardapio">
+                <img src="https://via.placeholder.com/250" alt="Prato 1">
+                <h3>Prato 1</h3>
+                <p>Deliciosa comida caseira com ingredientes frescos.</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="https://via.placeholder.com/250" alt="Prato 2">
+                <h3>Prato 2</h3>
+                <p>Sabores da estrada com um toque especial.</p>
+            </div>
+            <div class="item-cardapio">
+                <img src="https://via.placeholder.com/250" alt="Prato 3">
+                <h3>Prato 3</h3>
+                <p>O melhor da comida regional, feita com amor.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Estamos esperando por você! Venha nos visitar ou entre em contato:</p>
+        <p>Email: contato@beiradeestrada.com.br</p>
+        <p>Telefone: (00) 1234-5678</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Restaurante Beira de Estrada | Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
